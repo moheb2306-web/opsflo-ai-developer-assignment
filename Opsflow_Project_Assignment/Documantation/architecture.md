@@ -19,3 +19,24 @@ Files:-
     prompt.py	        Rules for category and priority
     models.py	        Pydantic model of the answer
     database.py	        Creates the table, saves and reads complaints
+
+
+
+--------------------------------------------------------------------------------------------
+------------------------------------for Task 2:---------------------------------------------
+--------------------------------------------------------------------------------------------
+
+
+document_loader.py reads the text files and adds metadata.
+
+chunking.py splits text into chunks of up to 400 characters, with overlap of up to 80.
+
+embeddings.py loads the local model all-MiniLM-L6-v2.
+
+vector_store.py stores the chunks in ChromaDB using cosine distance.
+
+retriever.py finds the top 3 chunks, with an optional file filter.
+
+llm_handler.py sends the question and chunks to Grok.
+
+main2.py connects all the steps and saves the logs.

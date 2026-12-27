@@ -23,3 +23,27 @@ Authentication, audit logging, PostgreSQL, human approval for critical maintenan
     Operations:
         Add logging, cost and latency monitoring, and automated tests.
         Alert the maintenance team when a High priority complaint arrives.
+
+
+--------------------------------------------------------------------------------------------
+------------------------------------for Task 2:---------------------------------------------
+--------------------------------------------------------------------------------------------
+
+
+    Add a FastAPI backend and a simple web interface.
+
+    Support PDF and Word documents only.
+
+    Update only new or changed documents instead of rebuilding the index.
+
+    Set a minimum similarity score to reject unrelated questions.
+
+    Show sources inside the final answer.
+
+    Add automated tests and measure retrieval and answer quality.
+
+    Add user login and access control for documents.
+
+    Improve error handling, retries and logging.
+
+    Require a qualified person to verify safety-related answers.

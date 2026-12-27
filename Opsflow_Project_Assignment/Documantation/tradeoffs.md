@@ -14,3 +14,22 @@
     The four fixed categories match the brief and make reporting easy. Some problems, such as hydraulic faults, may not fit well.
 
     If an API call fails, nothing is saved. This avoids incomplete records, but the user has to enter the complaint again. 
+
+
+--------------------------------------------------------------------------------------------
+------------------------------------for Task 2:---------------------------------------------
+--------------------------------------------------------------------------------------------
+
+    A local embedding model is free, but needs a large first download.
+
+    ChromaDB is easy to set up, but this local setup is not designed for many users.
+
+    Rebuilding the index keeps data fresh, but slows startup as documents grow.
+
+    Small chunks give focused results, but may split related information.
+
+    Top 3 retrieval keeps the prompt short, but may miss useful chunks or include unrelated ones.
+
+    A terminal app keeps the code simple, but is less friendly than a web interface.
+
+    The prompt tells Grok to use only the documents, but this cannot guarantee a correct answer.
