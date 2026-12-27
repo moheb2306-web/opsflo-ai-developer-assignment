@@ -1,0 +1,8 @@
+LOCKOUT AND TAGOUT
+Before any repair, switch off the machine, isolate the power supply, apply a lock and tag, and confirm the machine cannot start.
+
+PERSONAL PROTECTIVE EQUIPMENT
+Wear safety glasses, gloves suited to the task, and safety shoes. Do not wear loose clothing or jewellery near rotating parts.
+
+GUARDS
+Never run a machine with guards removed. Report damaged guards to the supervisor.

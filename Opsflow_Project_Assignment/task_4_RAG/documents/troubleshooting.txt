@@ -1,0 +1,8 @@
+PROBLEM: Conveyor belt is vibrating.
+Inspect roller alignment and check moving components. Look for damaged rollers, a loose frame, or material stuck to pulleys.
+
+PROBLEM: Motor is overheating.
+Check for blocked cooling vents, overload, low or unbalanced supply voltage, and worn bearings. Let the motor cool before restarting.
+
+PROBLEM: Pump has low flow.
+Check for a clogged inlet strainer, air leaks on the suction side, and a worn impeller.

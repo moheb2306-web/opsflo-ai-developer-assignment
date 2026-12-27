@@ -1,0 +1,4 @@
+DAILY: Listen for unusual noise, look for leaks, and confirm guards are in place.
+WEEKLY: Check conveyor belt tension and alignment. Clean motor cooling vents.
+MONTHLY: Lubricate bearings and inspect pump seals.
+QUARTERLY: Test emergency stops and inspect electrical connections.
