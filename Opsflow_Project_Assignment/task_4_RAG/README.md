@@ -1,6 +1,6 @@
 # Maintenance RAG Assistant
 
-A small chatbot that answers maintenance questions from `.txt` documents.
+A small chatbot that answers maintenance questions from `.txt` and .pdf documents.
 It shows the retrieved chunks first, then an answer written by Grok (xAI).
 
 ## How it works
@@ -17,9 +17,10 @@ load files -> split into chunks -> embeddings -> ChromaDB -> top 3 chunks -> Gro
 | main.py | Runs everything and writes the log |
 
 ## Setup
-    python -m venv venv
-    venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
-    pip install -r requirements.txt
+    uv init
+    uv venv 
+    .venv\Scripts\activate          # Mac/Linux: source venv/bin/activate
+    uv add -r requirements.txt
 
 Create an API key at https://console.x.ai and put it in `.env`:
 
@@ -29,8 +30,7 @@ Create an API key at https://console.x.ai and put it in `.env`:
 The first run downloads the embedding model, so it needs internet.
 
 ## Run
-    python main.py
-    python main.py troubleshooting.txt    # search one document only
+    uv run main.py
 
 Every question, retrieved chunk, source, score and answer is saved in
 `logs/retrieval_logs.json`.
